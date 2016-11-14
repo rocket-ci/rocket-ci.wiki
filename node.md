@@ -1,4 +1,5 @@
-WIP
+```bash
+```
 
 ## Examples
 
