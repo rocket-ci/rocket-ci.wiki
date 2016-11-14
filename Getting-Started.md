@@ -4,7 +4,7 @@ Rocket へようこそ。Rocket は Github と連携して自動的にソース�
 
  1. [Rocket](https://rocket-ci.com/login) へサインアップします
  1. [Repositories](https://rocket-ci.com/repositories) からビルドをしたいリポジトリを選びます
- 1. `rocket.sh` を作成してリポジトリのルートに追加します
+ 1. [`rocket.sh`](Configuration) を作成してリポジトリのルートに追加します
  1. Rocket のビルドを開始させるために Pull Request を作ります
  1. [Builds](https://rocket-ci.com/builds) からビルドステータスを確認します
 
