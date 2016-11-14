@@ -16,3 +16,7 @@ go get github.com/nlopes/slack
 go build
 go test ./...
 ```
+
+## Examples
+
+https://github.com/rocket-ci/gae-go-example
